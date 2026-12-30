@@ -1,0 +1,1 @@
+# firefox-pass-vault-extension
